@@ -1,0 +1,20 @@
+{
+  "name": "pmdarima",
+  "package": "pmdarima",
+  "version": "1.0.0",
+  "title": "مكتبة pmdarima — نماذج ARIMA التلقائية للغة APL",
+  "description": "نماذج ARIMA التلقائية. كلمات عربية للغة APL تلف حزمة pmdarima.",
+  "entry": "pmdarima_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pmdarima"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pmdarima"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pmdarima"
+}
