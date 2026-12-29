@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pmdarima للغة APL
 
 نماذج ARIMA التلقائية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pmdarima`.
